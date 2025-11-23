@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 cfeff9963bdbd60dd1d7980e539c12b9042a2928 Ahmad Zain <ahmad1zain10@gmail.com> 1763843799 +0200	commit (initial): Initial commit
+cfeff9963bdbd60dd1d7980e539c12b9042a2928 991bcfb3f9a4c95d3d916210d222b69f791fb053 Ahmad Zain <ahmad1zain10@gmail.com> 1763892195 +0200	commit: Remove secrets from tracked .env, add .env.example and .env.local (ignored)
+991bcfb3f9a4c95d3d916210d222b69f791fb053 3ec705d1409c8c621f9a55bc480a2b626258b470 Ahmad Zain <ahmad1zain10@gmail.com> 1763893502 +0200	commit: Sanitize env files, add backend start script, update documentation for instructor package

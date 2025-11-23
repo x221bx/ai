@@ -1,0 +1,13 @@
+node_modules/
+.pnp
+.pnp.js
+/.git
+*.log
+OllamaSetup.exe
+.idea/
+# Ignore environment files and local secrets
+*.env
+*.env.*
+backend/.env
+backend/.env.local
+chatgpt-clone/node_modules/
